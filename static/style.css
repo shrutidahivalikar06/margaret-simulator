@@ -1,0 +1,27 @@
+:root { --ink:#1f2a33; --bg:#f6f3ee; --card:#fff; --accent:#1d6f6a; --warn:#a33b20; }
+* { box-sizing: border-box; }
+[hidden] { display:none !important; }  /* or flex rules would un-hide controls */
+body { margin:0; font:17px/1.5 system-ui, sans-serif; color:var(--ink); background:var(--bg); }
+main { max-width:680px; margin:0 auto; padding:20px 16px 48px; }
+h1 { margin:0 0 4px; font-size:1.6rem; } h2 { margin-top:0; font-size:1.2rem; } h3 { margin:18px 0 4px; font-size:1.05rem; }
+.card { background:var(--card); border:1px solid #e2ddd3; border-radius:14px; padding:18px; margin:14px 0; }
+button { font:inherit; padding:10px 16px; border-radius:10px; border:1px solid #c9c3b8; background:#fff; cursor:pointer; }
+button:disabled { opacity:.5; cursor:default; }
+button:focus-visible, input:focus-visible { outline:3px solid #f0a830; outline-offset:2px; }
+.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+.warn { color:var(--warn); border-color:var(--warn); }
+#chat { height:340px; overflow-y:auto; display:flex; flex-direction:column; gap:10px; }
+.msg { padding:10px 14px; border-radius:14px; max-width:85%; }
+.margaret { background:#efe9f4; align-self:flex-start; }
+.student { background:#e0efed; align-self:flex-end; }
+.system { background:#fdf0ea; border:2px solid var(--warn); align-self:stretch; max-width:100%; }
+.msg b { display:block; font-size:.75rem; opacity:.65; }
+#status { min-height:1.5em; margin:4px 0; font-size:.95rem; }
+#controls { display:flex; flex-direction:column; gap:10px; }
+#talk { font-size:1.15rem; padding:16px; } #talk.recording { background:var(--warn); border-color:var(--warn); }
+#typed { display:flex; gap:8px; } #text { flex:1; min-width:0; font:inherit; padding:10px; border-radius:10px; border:1px solid #c9c3b8; }
+.row { display:flex; gap:8px; flex-wrap:wrap; justify-content:space-between; }
+.toggle { display:inline-block; margin:14px 16px 0 0; font-size:.9rem; }
+meter { width:180px; vertical-align:middle; }
+.rating { font-weight:600; }
+blockquote { margin:6px 0; padding-left:10px; border-left:3px solid #c9c3b8; font-size:.95rem; }
